@@ -35,7 +35,7 @@ swiperefreshlayout = "1.2.0"
 webkit = "1.14.0"
 collection = "1.5.0"
 
-zxingLite = "3.3.0"
+zxingLite = "3.4.0"
 wechatSdk = "6.8.0"
 
 #不要更新版本
