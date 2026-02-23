@@ -103,7 +103,7 @@ jobs:
           fi
 
       - name: Upload App To Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: legado.${{ env.product }}.${{ env.type }}
           if-no-files-found: ignore
