@@ -55,7 +55,7 @@ jsoup = "1.16.2"
 commonsText = "1.13.1"
 
 #noinspection NewerVersionAvailable
-media3 = "1.8.0"
+media3 = "1.9.2"
 
 #noinspection GradleDependency
 activity = "1.11.0"
