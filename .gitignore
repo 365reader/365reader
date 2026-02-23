@@ -1,0 +1,30 @@
+*.iml
+.gradle
+local.properties
+.DS_Store
+/build
+build/
+/captures
+.externalNativeBuild
+/release
+/tmp
+node_modules/
+/app/app
+/app/google
+/app/gradle.properties
+package-lock.json
+.idea/
+# Kotlin 2.0
+.kotlin/
+
+# 敏感文件
+app/google-services.json
+*.jks
+*.keystore
+*.cer
+
+# 忽略所有 md 文件（CHANGELOG.md 和 README 除外）
+*.md
+!CHANGELOG.md
+!English.md
+!modules/web/README.md

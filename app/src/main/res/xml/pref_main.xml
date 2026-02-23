@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:divider="@color/transparent"
+    app:allowDividerBelow="false">
+
+    <!-- 会员信息 -->
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_vip"
+        android:key="vip_member_info"
+        android:summary="@string/non_vip_tip"
+        android:title="@string/non_member"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_cfg_source"
+        android:key="bookSourceManage"
+        android:summary="本地书籍导入"
+        android:title="@string/book_source_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_arrange"
+        android:key="bookshelfManage"
+        android:summary="管理书架中的书籍"
+        android:title="@string/bookshelf_management"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_groups"
+        android:key="groupManage"
+        android:summary="管理书籍分组"
+        android:title="@string/group_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.NameListPreference
+        android:defaultValue="0"
+        android:entries="@array/theme_mode"
+        android:entryValues="@array/theme_mode_v"
+        android:icon="@drawable/ic_cfg_theme"
+        android:key="themeMode"
+        android:summary="@string/theme_mode_desc"
+        android:title="@string/theme_mode"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_play_24dp"
+        android:key="video_tutorial"
+        android:summary="@string/video_tutorial_summary"
+        android:title="@string/video_tutorial"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_bookmark"
+        android:key="bookmark"
+        android:summary="@string/all_bookmark"
+        android:title="@string/bookmark"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_history"
+        android:key="readRecord"
+        android:summary="@string/read_record_summary"
+        android:title="@string/read_record"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_folder_outline"
+        android:key="fileManage"
+        android:summary="@string/file_manage_summary"
+        android:title="@string/file_manage"
+        app:iconSpaceReserved="false" />
+
+    <!-- 关于菜单已隐藏
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_cfg_about"
+        android:key="about"
+        android:title="@string/about"
+        app:iconSpaceReserved="false" />
+    -->
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_document"
+        android:key="user_agreement"
+        android:title="@string/user_agreement"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_privacy"
+        android:key="privacy_policy"
+        android:title="@string/privacy_policy"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:icon="@drawable/ic_exit"
+        android:key="exit"
+        android:title="@string/exit"
+        app:iconSpaceReserved="false" />
+
+</androidx.preference.PreferenceScreen>

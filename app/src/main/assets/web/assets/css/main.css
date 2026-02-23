@@ -1,0 +1,220 @@
+/*
+	365阅读 - WiFi传输主题
+	现代化深色渐变设计
+*/
+
+/* Reset */
+html, body, div, span, applet, object,
+iframe, h1, h2, h3, h4, h5, h6, p, blockquote,
+pre, a, abbr, acronym, address, big, cite,
+code, del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var, b,
+u, i, center, dl, dt, dd, ol, ul, li, fieldset,
+form, label, legend, table, caption, tbody,
+tfoot, thead, tr, th, td, article, aside,
+canvas, details, embed, figure, figcaption,
+footer, header, hgroup, menu, nav, output, ruby,
+section, summary, time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+
+ol, ul {
+	list-style: none;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/* 基础样式 */
+html {
+	height: 100%;
+}
+
+body {
+	min-height: 100vh;
+	background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+	color: #e8e8e8;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* 动态背景装饰 */
+body::before {
+	content: '';
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: 
+		radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.15) 0%, transparent 50%),
+		radial-gradient(circle at 80% 20%, rgba(255, 119, 115, 0.1) 0%, transparent 50%),
+		radial-gradient(circle at 40% 40%, rgba(0, 212, 255, 0.08) 0%, transparent 40%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+/* Wrapper */
+#wrapper {
+	position: relative;
+	z-index: 1;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 2rem;
+}
+
+/* Banner区域 */
+#banner.major {
+	text-align: center;
+	padding: 3rem 2rem;
+}
+
+#banner .inner {
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+/* 标题样式 */
+header.major h1 {
+	font-size: 1.8rem;
+	font-weight: 300;
+	color: #fff;
+	margin-bottom: 0.5rem;
+	letter-spacing: 0.05em;
+	text-shadow: 0 2px 20px rgba(0, 212, 255, 0.3);
+	line-height: 1.4;
+}
+
+header.major h1::after {
+	content: '';
+	display: block;
+	width: 80px;
+	height: 2px;
+	background: linear-gradient(90deg, #00d4ff, #7877c6);
+	margin: 1.5rem auto 0;
+	border-radius: 2px;
+}
+
+/* 按钮容器 */
+.content {
+	margin-top: 3rem;
+}
+
+.actions {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 1rem 0;
+}
+
+.actions li {
+	display: block;
+}
+
+/* 按钮样式 */
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 200px;
+	padding: 1rem 2.5rem;
+	font-size: 1rem;
+	font-weight: 500;
+	color: #fff;
+	text-decoration: none;
+	background: linear-gradient(135deg, rgba(120, 119, 198, 0.3) 0%, rgba(0, 212, 255, 0.2) 100%);
+	border: 1px solid rgba(255, 255, 255, 0.15);
+	border-radius: 12px;
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	transition: all 0.3s ease;
+	cursor: pointer;
+	position: relative;
+	overflow: hidden;
+}
+
+.button::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: -100%;
+	width: 100%;
+	height: 100%;
+	background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+	transition: left 0.5s ease;
+}
+
+.button:hover {
+	background: linear-gradient(135deg, rgba(120, 119, 198, 0.5) 0%, rgba(0, 212, 255, 0.35) 100%);
+	border-color: rgba(0, 212, 255, 0.5);
+	transform: translateY(-2px);
+	box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+	color: #fff;
+}
+
+.button:hover::before {
+	left: 100%;
+}
+
+.button:active {
+	transform: translateY(0);
+}
+
+/* 按钮图标 */
+.button.next::after {
+	content: '→';
+	margin-left: 0.5rem;
+	transition: transform 0.3s ease;
+}
+
+.button:hover.next::after {
+	transform: translateX(4px);
+}
+
+/* 响应式 */
+@media screen and (max-width: 736px) {
+	#wrapper {
+		padding: 1.5rem;
+	}
+	
+	header.major h1 {
+		font-size: 1.4rem;
+	}
+	
+	.button {
+		min-width: 180px;
+		padding: 0.875rem 2rem;
+		font-size: 0.95rem;
+	}
+}
+
+@media screen and (max-width: 480px) {
+	header.major h1 {
+		font-size: 1.2rem;
+	}
+	
+	.button {
+		min-width: 160px;
+		padding: 0.75rem 1.5rem;
+	}
+}
+
+/* 隐藏元素 */
+.is-preload *, .is-preload *:before, .is-preload *:after {
+	animation: none !important;
+	transition: none !important;
+}

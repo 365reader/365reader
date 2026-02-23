@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="14dp">
+
+    <!-- 书名 -->
+    <TextView
+        android:id="@+id/tv_book_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/primaryText"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/tv_remove"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="凤凰架构：构建可靠的大型分布式系统" />
+
+    <!-- 阅读时长行 -->
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_reading_time"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:src="@drawable/ic_timer_black_24dp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_reading_time"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_reading_time"
+        app:tint="@color/secondaryText" />
+
+    <TextView
+        android:id="@+id/tv_reading_time_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/reading_time_tag"
+        android:textColor="@color/secondaryText"
+        android:textSize="13sp"
+        app:layout_constraintStart_toEndOf="@id/iv_reading_time"
+        app:layout_constraintTop_toBottomOf="@id/tv_book_name" />
+
+    <TextView
+        android:id="@+id/tv_reading_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/accent"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintBaseline_toBaselineOf="@id/tv_reading_time_tag"
+        app:layout_constraintStart_toEndOf="@id/tv_reading_time_tag"
+        tools:text="13秒" />
+
+    <!-- 最后阅读时间行 -->
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_last_read_time"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:src="@drawable/ic_history"
+        app:layout_constraintBottom_toBottomOf="@id/tv_last_read_time"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_last_read_time"
+        app:tint="@color/secondaryText" />
+
+    <TextView
+        android:id="@+id/tv_last_read_time_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="4dp"
+        android:text="@string/last_read_time_tag"
+        android:textColor="@color/secondaryText"
+        android:textSize="13sp"
+        app:layout_constraintStart_toEndOf="@id/iv_last_read_time"
+        app:layout_constraintTop_toBottomOf="@id/tv_reading_time_tag" />
+
+    <TextView
+        android:id="@+id/tv_last_read_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/secondaryText"
+        android:textSize="13sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/tv_last_read_time_tag"
+        app:layout_constraintStart_toEndOf="@id/tv_last_read_time_tag"
+        tools:text="2026-01-19" />
+
+    <!-- 清除按钮 -->
+    <TextView
+        android:id="@+id/tv_remove"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp"
+        android:text="@string/clear"
+        android:textColor="@color/accent"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 分割线 -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0.5dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_last_read_time_tag" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

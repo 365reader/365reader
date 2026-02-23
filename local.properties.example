@@ -1,0 +1,27 @@
+# 复制此文件为 local.properties 并填入你自己的配置值
+
+# Android SDK 路径
+sdk.dir=/path/to/your/Android/sdk
+
+# 微信开放平台
+WECHAT_APPID=wx_your_app_id_here
+WECHAT_APP_SECRET=your_wechat_app_secret_here
+
+# 穿山甲广告 AppID
+PANGLE_APP_ID=your_pangle_app_id_here
+
+# QQ互联
+QQ_APP_ID=your_qq_app_id_here
+QQ_APP_KEY=your_qq_app_key_here
+QQ_GROUP_NUMBER=your_qq_group_here
+
+# 签名配置（发布版本需要）
+RELEASE_STORE_FILE=/path/to/your/keystore.jks
+RELEASE_STORE_PASSWORD=your_store_password
+RELEASE_KEY_ALIAS=your_key_alias
+RELEASE_KEY_PASSWORD=your_key_password
+
+# 后端API地址
+API_BASE_URL=https://your-domain.com/api/admin/
+SERVER_DOMAIN=https://your-domain.com
+APP_SHARE_URL=https://your-domain.com

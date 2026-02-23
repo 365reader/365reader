@@ -1,0 +1,66 @@
+pluginManagement {
+    repositories {
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        //原仓库
+        gradlePluginPortal()
+        mavenCentral()
+        //镜像仓库,无法连接源仓库自行启用镜像仓库,不要提交修改
+        //maven { url "https://maven-central-asia.storage-download.googleapis.com/maven2/" }
+        //maven { url 'https://maven.aliyun.com/repository/google' }
+        //maven { url 'https://maven.aliyun.com/repository/public' }
+        //maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        //maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+    }
+}
+
+// 添加工具链下载配置
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        //原仓库
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        maven {
+            url 'https://jitpack.io'
+            content {
+                includeGroupByRegex("com\\.github.*")
+            }
+        }
+        // 穿山甲广告SDK仓库
+        maven {
+            url 'https://artifact.bytedance.com/repository/pangle'
+        }
+        mavenCentral()
+        
+        // 本地AAR文件仓库（用于穿山甲SDK）
+        flatDir {
+            dirs 'app/libs'
+        }
+
+        //镜像仓库,无法连接源仓库自行启用镜像仓库,不要提交修改
+        //maven { url "https://maven-central-asia.storage-download.googleapis.com/maven2/" }
+        //maven { url 'https://maven.aliyun.com/repository/google' }
+        //maven { url 'https://maven.aliyun.com/repository/public' }
+        //maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+    }
+}
+rootProject.name = '365'
+
+include ':app'
+include ':modules:book'
+include ':modules:rhino'

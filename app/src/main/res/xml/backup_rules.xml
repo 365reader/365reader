@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    备份规则配置
+    排除VIP相关的SharedPreferences，防止删除app后重装时数据被恢复
+-->
+<full-backup-content>
+    <!-- 排除离线VIP数据，防止作弊 -->
+    <exclude domain="sharedpref" path="offline_vip_prefs.xml" />
+    <!-- 排除广告配置缓存 -->
+    <exclude domain="sharedpref" path="ad_config_prefs.xml" />
+</full-backup-content>

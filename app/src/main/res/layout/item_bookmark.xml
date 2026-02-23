@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_bookmark_item"
+    android:padding="14dp">
+
+    <!-- 类型图标 -->
+    <FrameLayout
+        android:id="@+id/fl_icon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_bookmark_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_icon"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_bookmark"
+            app:tint="@color/accent" />
+    </FrameLayout>
+
+    <!-- 类型标签 -->
+    <TextView
+        android:id="@+id/tv_type_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:background="@drawable/bg_bookmark_tag"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp"
+        android:text="书签"
+        android:textColor="@color/accent"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/fl_icon"
+        app:layout_constraintTop_toTopOf="@id/fl_icon" />
+
+    <!-- 章节名称 -->
+    <TextView
+        android:id="@+id/tv_chapter_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/primaryText"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tv_type_tag"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_type_tag"
+        app:layout_constraintTop_toTopOf="@id/tv_type_tag"
+        tools:text="第一章 穿越成君主" />
+
+    <!-- 书籍文本/位置 -->
+    <TextView
+        android:id="@+id/tv_book_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/secondaryText"
+        android:textSize="12sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/fl_icon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/fl_icon"
+        app:layout_constraintTop_toBottomOf="@id/tv_type_tag"
+        tools:text="制作,仅供预览交流学习使用,版权归原作者和..."
+        tools:visibility="visible" />
+
+    <!-- 书签内容/备注 -->
+    <TextView
+        android:id="@+id/tv_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_bookmark_content"
+        android:ellipsize="end"
+        android:lineSpacingExtra="3dp"
+        android:maxLines="2"
+        android:padding="10dp"
+        android:textColor="@color/secondaryText"
+        android:textSize="13sp"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/fl_icon"
+        tools:text="这段内容写得很好..."
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

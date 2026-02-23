@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_privacy_policy"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="24dp"
+    android:paddingBottom="20dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="服务协议和隐私政策"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#DE000000"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 内容滚动区域 -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 欢迎语 -->
+            <TextView
+                android:id="@+id/tv_welcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="欢迎使用365阅读(365小说阅读器)"
+                android:textSize="14sp"
+                android:textColor="#DE000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 协议说明 -->
+            <TextView
+                android:id="@+id/tv_agreement_intro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 同意说明 -->
+            <TextView
+                android:id="@+id/tv_consent_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 权限说明标题 -->
+            <TextView
+                android:id="@+id/tv_permission_notice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- 存储权限 -->
+            <TextView
+                android:id="@+id/tv_storage_permission"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="存储权限："
+                android:textSize="14sp"
+                android:textColor="#DE000000"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/tv_storage_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="用于扫描获取复制和管理本机的可阅读文件。"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 设备信息 -->
+            <TextView
+                android:id="@+id/tv_device_permission"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="设备信息（电话权限）、（IMEI/android ID/DEVICE_ID/IDFA、SIM卡IMSI信息、OAID）、软件安装列表："
+                android:textSize="14sp"
+                android:textColor="#DE000000"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/tv_device_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="用于应用识别用户和SDK功能的实现，统计服务，校准以提供统计分析服务，并通过应用启动数据及异常错误日志分析改进性能和用户体验。"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- 分隔线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:background="#1F000000"
+                android:layout_marginVertical="12dp" />
+
+            <!-- 第三方SDK信息收集说明 -->
+            <TextView
+                android:id="@+id/tv_sdk_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#DE000000"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/tv_sdk_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 分隔线 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:background="#1F000000"
+                android:layout_marginVertical="12dp" />
+
+            <!-- 开源声明 -->
+            <TextView
+                android:id="@+id/tv_opensource_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="开源声明："
+                android:textSize="14sp"
+                android:textColor="#DE000000"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/tv_opensource_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#8A000000"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tv_opensource_detail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="查看完整开源声明 >"
+                android:textSize="13sp"
+                android:textColor="@color/primary"
+                android:lineSpacingExtra="4dp"
+                android:paddingVertical="4dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- 同意并允许按钮 -->
+    <TextView
+        android:id="@+id/btn_agree"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_button_primary"
+        android:gravity="center"
+        android:text="同意并允许"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <!-- 拒绝并退出按钮 -->
+    <TextView
+        android:id="@+id/btn_refuse"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="拒绝并退出"
+        android:textColor="#8A000000"
+        android:textSize="14sp" />
+
+</LinearLayout>

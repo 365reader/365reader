@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh" class="">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" href="./favicon.ico" />
+        <link rel="icon" type="image/png" sizes="16x16" href="./assets/logo-16.png"/>
+        <link rel="icon" type="image/png" sizes="32x32" href="./assets/logo-32.png"/>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>365阅读 - 书架</title>
+        <script type="module" crossorigin src="./assets/index-Bzc_1ih9.js"></script>
+        <link rel="modulepreload" crossorigin href="./assets/vendor-DYWUNZmw.js">
+        <link rel="stylesheet" crossorigin href="./assets/vendor-DTEacnE_.css">
+        <link rel="stylesheet" crossorigin href="./assets/index-CrxHVQK7.css">
+        <style>
+            /* 深色主题覆盖样式 */
+            :root {
+                --bg-primary: #1a1a2e;
+                --bg-secondary: #16213e;
+                --bg-tertiary: #0f3460;
+                --text-primary: #e8e8e8;
+                --text-secondary: #8892a0;
+                --accent-primary: #00d4ff;
+                --accent-secondary: #7877c6;
+            }
+            
+            html, body {
+                background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 50%, var(--bg-tertiary) 100%) !important;
+                min-height: 100vh;
+            }
+            
+            body::before {
+                content: '';
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: 
+                    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.15) 0%, transparent 50%),
+                    radial-gradient(circle at 80% 20%, rgba(255, 119, 115, 0.1) 0%, transparent 50%),
+                    radial-gradient(circle at 40% 40%, rgba(0, 212, 255, 0.08) 0%, transparent 40%);
+                pointer-events: none;
+                z-index: 0;
+            }
+            
+            #app {
+                position: relative;
+                z-index: 1;
+                color: var(--text-primary) !important;
+            }
+            
+            /* 导航栏 */
+            .navigation-wrapper {
+                background: rgba(255, 255, 255, 0.03) !important;
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+            }
+            
+            .navigation-title {
+                color: #fff !important;
+            }
+            
+            .navigation-sub-title {
+                color: var(--text-secondary) !important;
+            }
+            
+            .recent-title, .setting-title {
+                color: var(--text-secondary) !important;
+            }
+            
+            .recent-book, .setting-connect, .setting-item {
+                color: var(--text-primary) !important;
+            }
+            
+            /* 搜索框 */
+            .el-input__wrapper {
+                background: rgba(255, 255, 255, 0.05) !important;
+                border: 1px solid rgba(255, 255, 255, 0.1) !important;
+                box-shadow: none !important;
+            }
+            
+            .el-input__inner {
+                color: var(--text-primary) !important;
+            }
+            
+            .el-input__inner::placeholder {
+                color: var(--text-secondary) !important;
+            }
+            
+            /* 书架区域 */
+            .shelf-wrapper {
+                background: transparent !important;
+            }
+            
+            /* 书籍卡片 */
+            .book {
+                background: rgba(255, 255, 255, 0.03) !important;
+                border: 1px solid rgba(255, 255, 255, 0.08) !important;
+                border-radius: 16px !important;
+                transition: all 0.3s ease !important;
+            }
+            
+            .book:hover {
+                background: rgba(0, 212, 255, 0.08) !important;
+                border-color: rgba(0, 212, 255, 0.3) !important;
+                transform: translateY(-2px);
+                box-shadow: 0 8px 32px rgba(0, 212, 255, 0.15) !important;
+            }
+            
+            .book .name {
+                color: #fff !important;
+            }
+            
+            .book .sub {
+                color: var(--text-secondary) !important;
+            }
+            
+            .book .intro, .book .dur-chapter, .book .last-chapter {
+                color: var(--text-secondary) !important;
+            }
+            
+            /* 封面图片 */
+            .cover-img .cover {
+                border-radius: 8px !important;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+            }
+            
+            /* Element Plus 组件覆盖 */
+            .el-tag {
+                background: rgba(0, 212, 255, 0.15) !important;
+                border-color: rgba(0, 212, 255, 0.3) !important;
+                color: var(--accent-primary) !important;
+            }
+            
+            .el-button--primary {
+                background: linear-gradient(135deg, var(--accent-secondary) 0%, var(--accent-primary) 100%) !important;
+                border: none !important;
+            }
+            
+            .el-button--primary:hover {
+                opacity: 0.9;
+            }
+            
+            /* 滚动条 */
+            ::-webkit-scrollbar {
+                width: 6px;
+                height: 6px;
+            }
+            
+            ::-webkit-scrollbar-track {
+                background: rgba(255, 255, 255, 0.05);
+                border-radius: 3px;
+            }
+            
+            ::-webkit-scrollbar-thumb {
+                background: rgba(0, 212, 255, 0.3);
+                border-radius: 3px;
+            }
+            
+            ::-webkit-scrollbar-thumb:hover {
+                background: rgba(0, 212, 255, 0.5);
+            }
+            
+            /* 加载动画 */
+            .el-loading-mask {
+                background: rgba(26, 26, 46, 0.9) !important;
+            }
+            
+            .el-loading-spinner .path {
+                stroke: var(--accent-primary) !important;
+            }
+            
+            .el-loading-text {
+                color: var(--text-primary) !important;
+            }
+            
+            /* 对话框 */
+            .el-dialog {
+                background: rgba(22, 33, 62, 0.95) !important;
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border: 1px solid rgba(255, 255, 255, 0.1) !important;
+                border-radius: 16px !important;
+            }
+            
+            .el-dialog__title {
+                color: #fff !important;
+            }
+            
+            .el-dialog__body {
+                color: var(--text-primary) !important;
+            }
+            
+            /* 底部图标 */
+            .bottom-icons {
+                background: rgba(26, 26, 46, 0.8) !important;
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+            
+            /* 移动端适配 */
+            @media screen and (max-width: 750px) {
+                .navigation-wrapper {
+                    border-right: none !important;
+                    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div id="app"></div>
+    </body>
+</html>

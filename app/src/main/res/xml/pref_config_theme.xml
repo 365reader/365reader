@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.preference.CheckBoxPreference
+        android:key="theme_follow_system"
+        android:title="@string/flow_sys"
+        android:widgetLayout="@layout/item_theme_radio"
+        app:iconSpaceReserved="false" />
+
+    <androidx.preference.CheckBoxPreference
+        android:key="theme_day"
+        android:title="@string/day_theme"
+        android:widgetLayout="@layout/item_theme_radio"
+        app:iconSpaceReserved="false" />
+
+    <androidx.preference.CheckBoxPreference
+        android:key="theme_night"
+        android:title="@string/night_theme"
+        android:widgetLayout="@layout/item_theme_radio"
+        app:iconSpaceReserved="false" />
+
+    <androidx.preference.CheckBoxPreference
+        android:key="theme_eink"
+        android:title="@string/eink_theme"
+        android:widgetLayout="@layout/item_theme_radio"
+        app:iconSpaceReserved="false" />
+
+</androidx.preference.PreferenceScreen>

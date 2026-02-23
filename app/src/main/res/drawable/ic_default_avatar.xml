@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    
+    <!-- 圆形背景 -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M28,28m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    
+    <!-- 用户头像轮廓 -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M28,14c4.42,0 8,3.58 8,8s-3.58,8 -8,8 -8,-3.58 -8,-8 3.58,-8 8,-8zM28,38c8,0 16,4 16,8v2H12v-2c0,-4 8,-8 16,-8z" />
+    
+</vector>

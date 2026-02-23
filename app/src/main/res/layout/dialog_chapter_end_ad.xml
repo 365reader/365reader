@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- 广告卡片容器 -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_card_view"
+        android:elevation="8dp"
+        android:padding="4dp">
+
+        <!-- 右上角关闭按钮 -->
+        <ImageView
+            android:id="@+id/iv_close"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/shape_chapter_ad_close_dark"
+            android:padding="6dp"
+            android:src="@drawable/ic_close"
+            android:elevation="10dp"
+            android:contentDescription="关闭广告"
+            tools:ignore="HardcodedText" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- 广告内容区域 -->
+            <FrameLayout
+                android:id="@+id/fl_ad_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="280dp"
+                android:minHeight="120dp">
+
+                <!-- 加载中提示 -->
+                <ProgressBar
+                    android:id="@+id/progress_loading"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="center"
+                    android:indeterminateTint="@color/primary" />
+
+            </FrameLayout>
+
+            <!-- 免广告按钮 -->
+            <TextView
+                android:id="@+id/tv_no_ad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="6dp"
+                android:text="开通会员免广告"
+                android:textColor="@color/primary"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- 隐藏的底部提示（保留兼容性） -->
+    <TextView
+        android:id="@+id/tv_bottom_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:text="" />
+
+</FrameLayout>
